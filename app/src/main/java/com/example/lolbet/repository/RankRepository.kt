@@ -1,7 +1,7 @@
 package com.example.lolbet.repository
 
 import com.example.lolbet.R
-import com.example.lolbet.data.Rank
+import com.example.lolbet.domain.model.Rank
 
 object RankRepository {
     val ranks = listOf(

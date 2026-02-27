@@ -3,10 +3,10 @@ package com.example.lolbet.viewmodel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
-import com.example.lolbet.data.Bet
-import com.example.lolbet.data.BetForEnum
-import com.example.lolbet.data.BetStatusEnum
-import com.example.lolbet.data.Player
+import com.example.lolbet.domain.model.Bet
+import com.example.lolbet.domain.model.BetForEnum
+import com.example.lolbet.domain.model.BetStatusEnum
+import com.example.lolbet.domain.model.Player
 import com.example.lolbet.repository.PlayerRepository
 import com.example.lolbet.repository.UserRepository
 

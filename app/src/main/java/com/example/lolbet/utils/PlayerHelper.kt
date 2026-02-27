@@ -5,7 +5,7 @@ import android.text.Spannable
 import android.text.SpannableString
 import android.text.style.RelativeSizeSpan
 import com.example.lolbet.R
-import com.example.lolbet.data.Player
+import com.example.lolbet.domain.model.Player
 
 /**
  * Formate le texte des boutons de vote avec un sous-titre plus petit pour le nombre de votes.

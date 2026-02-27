@@ -3,8 +3,8 @@ package com.example.lolbet.viewmodel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
-import com.example.lolbet.data.Rank
-import com.example.lolbet.data.User
+import com.example.lolbet.domain.model.Rank
+import com.example.lolbet.domain.model.User
 import com.example.lolbet.repository.PlayerRepository
 import com.example.lolbet.repository.RankRepository
 import com.example.lolbet.repository.UserRepository

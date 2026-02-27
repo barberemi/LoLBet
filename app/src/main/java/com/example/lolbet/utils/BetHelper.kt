@@ -2,8 +2,8 @@ package com.example.lolbet.utils
 
 import android.content.Context
 import com.example.lolbet.R
-import com.example.lolbet.data.Bet
-import com.example.lolbet.data.BetForEnum
+import com.example.lolbet.domain.model.Bet
+import com.example.lolbet.domain.model.BetForEnum
 
 fun Bet.isPlayerBet(): Boolean {
     return hasBetFor == BetForEnum.PLAYER_WINNING || hasBetFor == BetForEnum.PLAYER_LOSING

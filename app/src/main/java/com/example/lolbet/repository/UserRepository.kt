@@ -1,9 +1,9 @@
 package com.example.lolbet.repository
 
-import com.example.lolbet.data.Bet
-import com.example.lolbet.data.BetForEnum
-import com.example.lolbet.data.BetStatusEnum
-import com.example.lolbet.data.User
+import com.example.lolbet.domain.model.Bet
+import com.example.lolbet.domain.model.BetForEnum
+import com.example.lolbet.domain.model.BetStatusEnum
+import com.example.lolbet.domain.model.User
 
 object UserRepository {
     private var currentUser: User = User(

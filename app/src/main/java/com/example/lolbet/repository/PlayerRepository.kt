@@ -1,6 +1,6 @@
 package com.example.lolbet.repository
 
-import com.example.lolbet.data.Player
+import com.example.lolbet.domain.model.Player
 
 object PlayerRepository {
     private val players = mutableListOf<Player>(

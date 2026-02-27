@@ -1,7 +1,7 @@
 package com.example.lolbet.repository
 
 import com.example.lolbet.R
-import com.example.lolbet.data.Team
+import com.example.lolbet.domain.model.Team
 
 object TeamRepository {
     private val teams = listOf<Team>(
